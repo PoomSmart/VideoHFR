@@ -1,7 +1,7 @@
 Package: com.ps.videohfr
 Name: VideoHFR
 Depends: mobilesubstrate, firmware (>= 9.0), gsc.still-camera
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm
 Description: Uses slo-mo HFR (720p/1080p 120 and 240, 4K120/100) as normal Camera Video.
 Maintainer: PoomSmart
